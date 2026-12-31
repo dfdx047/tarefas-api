@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 DFD (dfdx047)
+
 package com.example.tarefas.repository;
 
 import com.example.tarefas.model.Tarefa;

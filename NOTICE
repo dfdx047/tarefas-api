@@ -1,0 +1,8 @@
+tarefas-api
+Copyright (c) 2026 DFD (dfdx047)
+Repository: https://github.com/dfdx047/tarefas-api
+
+Licensed under the MIT License (see LICENSE).
+
+Third-Party Notices:
+Third-party dependencies declared in pom.xml (Spring Boot, Hibernate/JPA, MySQL Connector, etc.) remain under their respective licenses.
